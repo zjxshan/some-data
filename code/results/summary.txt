@@ -1,0 +1,13 @@
+GST sequence preprocessing summary
+============================================================
+
+Number of sequences: 35
+Sequence length range: 213–237 aa
+Mean sequence length: 218.37 aa
+Alignment length: 286
+Reliable alignment positions: 213
+Conserved reliable positions: 9
+Variable reliable positions: 204
+
+Binding-energy records: 35
+Binding-energy range: 16.7508 to 39.7098

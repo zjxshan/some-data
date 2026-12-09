@@ -1,0 +1,48 @@
+======================================================================
+STEP 3.1 SUMMARY
+GST Physicochemical PCA + Binding-energy Landscape
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+GST sequences: 35
+Physicochemical features: 440
+
+PCA
+----------------------------------------------------------------------
+PCs required for 80% variance: 10
+PCs required for 90% variance: 16
+PCs required for 95% variance: 21
+PC1 explained variance: 0.2912
+PC2 explained variance: 0.1110
+PC3 explained variance: 0.0829
+
+FEATURE CORRELATION
+----------------------------------------------------------------------
+N_feature_pairs: 193600.000000
+Mean_abs_Spearman: nan
+Median_abs_Spearman: nan
+Fraction_abs_rho_ge_0.7: 0.020170
+Fraction_abs_rho_ge_0.8: 0.010888
+Fraction_abs_rho_ge_0.9: 0.004669
+Max_abs_Spearman: nan
+
+PC vs BINDING ENERGY
+----------------------------------------------------------------------
+PC1: Pearson r = 0.0193, p = 0.9124; Spearman rho = 0.0838, p = 0.6324
+PC2: Pearson r = -0.2367, p = 0.1709; Spearman rho = -0.0838, p = 0.6324
+PC3: Pearson r = 0.0579, p = 0.7411; Spearman rho = -0.0801, p = 0.6473
+PC4: Pearson r = -0.1023, p = 0.5589; Spearman rho = -0.0471, p = 0.7884
+PC5: Pearson r = -0.0872, p = 0.6183; Spearman rho = -0.1423, p = 0.4148
+PC6: Pearson r = -0.0124, p = 0.9437; Spearman rho = 0.1028, p = 0.5568
+PC7: Pearson r = -0.0538, p = 0.7589; Spearman rho = 0.0230, p = 0.8958
+PC8: Pearson r = 0.2097, p = 0.2265; Spearman rho = 0.2084, p = 0.2296
+PC9: Pearson r = -0.3954, p = 0.01872; Spearman rho = -0.2896, p = 0.09147
+PC10: Pearson r = 0.1742, p = 0.317; Spearman rho = -0.0297, p = 0.8655
+
+INTERPRETATION NOTE
+----------------------------------------------------------------------
+PCA is exploratory and unsupervised.
+Binding energy was not used to construct the PCA.
+A PC-energy correlation does not by itself establish causality or predictive performance.
+Supervised prediction will be evaluated separately using cross-validated Elastic Net and XGBoost.

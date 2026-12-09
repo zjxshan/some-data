@@ -1,0 +1,8 @@
+Metric,Value
+N_feature_pairs,193600.0
+Mean_abs_Spearman,
+Median_abs_Spearman,
+Fraction_abs_rho_ge_0.7,0.020170454545454547
+Fraction_abs_rho_ge_0.8,0.010888429752066116
+Fraction_abs_rho_ge_0.9,0.004669421487603306
+Max_abs_Spearman,

@@ -1,0 +1,42 @@
+GST Step 2 (Reference-Anchored)
+Sequence–Binding Energy Association Analysis
+======================================================================
+
+Analyzed reliable variable positions: 211
+
+Statistically significant associations
+----------------------------------------------------------------------
+Kruskal-Wallis FDR < 0.05: 0
+hydrophobicity FDR < 0.05: 0
+volume FDR < 0.05: 0
+polarity FDR < 0.05: 0
+charge FDR < 0.05: 0
+aromaticity FDR < 0.05: 0
+hbond_donor FDR < 0.05: 0
+hbond_acceptor FDR < 0.05: 0
+
+Consensus candidates: 2
+
+Top 20 positions by combined exploratory rank
+----------------------------------------------------------------------
+ Alignment_Position  N_Unique_AA     Unique_AA  Shannon_Entropy  Mutual_Information  Kruskal_Wallis_H  Kruskal_Wallis_FDR  Max_Abs_Property_Rho  Combined_Rank  Consensus_Candidate
+                 56            3           AVY         1.158605            0.327349          7.880079            0.934669              0.536745       2.333333                 True
+                112            7       FHLPQSY         2.048896            0.165731          7.169935            0.996429              0.442690       5.333333                 True
+                173            8      FHILMPRT         2.355760            0.131810          8.577438            0.996429              0.381795       9.000000                False
+                141            6        ADEGKL         1.599234            0.136038          5.292955            0.996429              0.373764      15.333333                False
+                123            7       AFGKQRS         2.126631            0.186449          5.516578            0.996429              0.322098      16.000000                False
+                 45            7       FHIKLWY         1.735088            0.092442          5.899168            0.996429              0.372213      18.666667                False
+                121            6        FGIKLS         2.094771            0.139122          4.303658            0.996429              0.346943      19.333333                False
+                102            6        AEFIRV         1.257715            0.082126          5.374690            0.996429              0.439639      19.333333                False
+                 44            9     DEHKPQRSY         2.420347            0.061185          4.328187            0.996429              0.404226      26.000000                False
+                204            3           APS         1.050369            0.086589          3.684399            0.996429              0.374943      26.333333                False
+                197            7       DEIKLMS         2.080981            0.056485          6.120415            0.996429              0.353584      27.333333                False
+                 33            4          IKLV         0.970063            0.052130          4.418182            0.996429              0.423085      29.333333                False
+                 12            6        AGNPTV         1.691952            0.034659          6.380782            0.996429              0.355192      30.000000                False
+                 61            4          DEGN         1.072380            0.162825          3.035630            0.996429              0.289972      31.333333                False
+                131            9     ADEGIQSTV         2.649408            0.068788          4.201505            0.996429              0.315981      32.666667                False
+                 22            8      ADFIKLNV         2.231478            0.071999          5.077715            0.996429              0.272571      36.000000                False
+                210           13 ADEFKMNPQRSVY         3.277202            0.000000          9.792337            0.996429              0.495973      37.666667                False
+                106            6        AFKNQY         1.305824            0.065810          2.953846            0.996429              0.337783      38.000000                False
+                104            8      ADGLMSTV         2.135824            0.096874          3.100727            0.996429              0.266200      41.666667                False
+                105            8      ADGHMNQY         2.099334            0.019708          5.729947            0.996429              0.285066      44.666667                False

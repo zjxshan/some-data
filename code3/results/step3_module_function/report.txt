@@ -1,0 +1,35 @@
+STEP 3.3 - Module Functional Analysis
+======================================================================
+
+Sequences: 28
+Modules analyzed: [1, 2]
+
+Module analysis:
+----------------------------------------------------------------------
+            Feature  Pearson_r  Pearson_p  Spearman_r  Spearman_p  MannWhitney_p      AUC  Module Feature_type
+        Module1_PC1   0.110915   0.574193    0.037777    0.848642       0.448369 0.502551       1          PC1
+Module1_SitePC1Mean   0.046898   0.812674    0.003285    0.986764       0.629486 0.609694       1  SitePC1Mean
+    Module1_3Djoint        NaN        NaN         NaN         NaN            NaN 0.633333       1      3Djoint
+        Module2_PC1   0.042905   0.828379    0.008212    0.966917       1.000000 0.553571       2          PC1
+Module2_SitePC1Mean  -0.068529   0.728969   -0.002737    0.988970       0.800491 0.548469       2  SitePC1Mean
+    Module2_3Djoint        NaN        NaN         NaN         NaN            NaN 0.511111       2      3Djoint
+
+Single-site comparison:
+----------------------------------------------------------------------
+      Feature  Pearson_r  Pearson_p  Spearman_r  Spearman_p  MannWhitney_p      AUC  Site
+Site173_Hydro   0.409114   0.030638    0.266622    0.170224       0.510175 0.599490   173
+Site109_Hydro   0.133020   0.499808    0.000361    0.998545       0.795509 0.548469   109
+ Site12_Hydro  -0.393864   0.038099   -0.386581    0.042143       0.025031 0.663265    12
+Site180_Hydro  -0.017877   0.928057    0.014195    0.942847       0.228151 0.507653   180
+
+Module vs single:
+----------------------------------------------------------------------
+ Module  N_Sites  Module_PC1_AUC  Module_PC1_Spearman_r  Module_PC1_p Best_Single_Site  Best_Single_Step25_Effect
+      1       18        0.502551               0.037777      0.848642   [12, 109, 173]                       1.71
+      2       14        0.553571               0.008212      0.966917            [180]                       1.21
+
+Permutation test:
+----------------------------------------------------------------------
+ Module  Observed_Spearman_r  Observed_abs_r  Null_mean_abs_r  P_empirical
+      1             0.037777        0.037777         0.156831     0.842158
+      2             0.008212        0.008212         0.156459     0.979021

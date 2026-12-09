@@ -1,0 +1,31 @@
+======================================================================
+STEP 3 - Filtered MSA Columns Summary
+======================================================================
+Sequences: 35
+Original MSA columns: 286
+Filtered columns: 196
+Pocket residues forced: 12
+Features: 588 (3 properties per position)
+
+Elastic Net LOOCV R² = -0.3718
+XGBoost LOOCV R² = -0.2719
+
+Top 10 Consensus Candidates:
+   85         EN_rank=2 XGB_rank=1 Consensus=1.5
+  252         EN_rank=4 XGB_rank=2 Consensus=3.0
+  258         EN_rank=7 XGB_rank=3 Consensus=5.0
+   59         EN_rank=9 XGB_rank=5 Consensus=7.0
+  196         EN_rank=6 XGB_rank=9 Consensus=7.5
+  130         EN_rank=8 XGB_rank=10 Consensus=9.0
+   60         EN_rank=5 XGB_rank=16 Consensus=10.5
+  216         EN_rank=15 XGB_rank=7 Consensus=11.0
+  237         EN_rank=12 XGB_rank=14 Consensus=13.0
+  234         EN_rank=3 XGB_rank=24 Consensus=13.5
+
+Output files:
+  xgboost_stability.csv
+  loocv_predictions.csv
+  model_comparison.csv
+  loocv_performance.csv
+  elastic_net_coefficients.csv
+  step3_filtered_summary.txt

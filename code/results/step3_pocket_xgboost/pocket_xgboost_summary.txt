@@ -1,0 +1,37 @@
+======================================================================
+STEP 3 - Pocket-Only XGBoost Summary
+======================================================================
+Sequences: 35
+Pocket positions: 12
+Features: 36 (3 properties per residue)
+
+LOOCV R² = -0.0937
+LOOCV RMSE = 5.8631
+
+Top 5 SHAP importance (aggregated):
+  F112 (MSA 147): mean_SHAP=0.3794
+  V12 (MSA 37): mean_SHAP=0.2545
+  Y175 (MSA 218): mean_SHAP=0.2403
+  F116 (MSA 151): mean_SHAP=0.1608
+  V111 (MSA 146): mean_SHAP=0.1414
+
+Top 5 Bootstrap stability (Top5 frequency):
+  F112 (MSA 147): freq=0.95
+  V12 (MSA 37): freq=0.74
+  A172 (MSA 215): freq=0.79
+  Y175 (MSA 218): freq=0.66
+  F116 (MSA 151): freq=0.69
+
+Interpretation:
+  ⚠️ XGBoost shows no predictive power on this feature set.
+
+Output files:
+  shap_importance_plot.png
+  stability_plot.png
+  loocv_predictions.csv
+  pocket_xgboost_summary.txt
+  stability_selection.csv
+  model_comparison.csv
+  shap_summary_plot.png
+  shap_importance.csv
+  loocv_performance.csv

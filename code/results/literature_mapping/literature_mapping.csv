@@ -1,0 +1,7 @@
+Reference_Protein,Species,PDB,Residue,Position,Evidence,Reference,Reference_ID_in_MSA,MSA_Position,MSA_Residue,Mapping_Status
+GST-36,Populus trichocarpa,8AGQ,V,12,Hydrophobic interaction + backbone H-bond,Eichenberger et al. Nature Catalysis 2023,GST-36,37,V,PASS
+GST-36,Populus trichocarpa,8AGQ,R,16,Water-mediated bridge to substrate,Eichenberger et al. Nature Catalysis 2023,GST-36,41,R,PASS
+GST-36,Populus trichocarpa,8AGQ,N,108,Hydrogen bond with substrate analogue; flavonoid recognition,Eichenberger et al. Nature Catalysis 2023,GST-36,143,N,PASS
+GST-36,Populus trichocarpa,8AGQ,F,112,π-π interaction with substrate analogue,Eichenberger et al. Nature Catalysis 2023,GST-36,147,F,PASS
+GST-36,Populus trichocarpa,8AGQ,V,115,Hydrophobic interaction with substrate,Eichenberger et al. Nature Catalysis 2023,GST-36,150,V,PASS
+GST-36,Populus trichocarpa,8AGQ,Y,175,Water-mediated bridge to substrate,Eichenberger et al. Nature Catalysis 2023,GST-36,218,Y,PASS

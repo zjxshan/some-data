@@ -1,0 +1,24 @@
+======================================================================
+STEP 3 (Reduced) SUMMARY
+======================================================================
+Number of sequences: 35
+Variable positions: 241
+Original features: 723
+Selected top K features: 50
+
+LOOCV Performance:
+     Model       R2     RMSE
+ElasticNet 0.054327 5.451929
+   XGBoost 0.100905 5.315971
+  Baseline 0.000000 5.606344
+
+Consensus candidates (freq ≥ 0.8): 13
+Top 5 candidates:
+  Pos 5: score=1.0439, Novel
+  Pos 29: score=0.6861, Novel
+  Pos 31: score=0.6530, Novel
+  Pos 35: score=0.6515, Nearby
+  Pos 32: score=0.4346, Novel
+
+Literature anchors (PtGSTF8): 37, 41, 143, 147, 150, 218
+Output directory: /home/sqs/beilin-2/code/results/step3_reduced

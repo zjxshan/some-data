@@ -1,0 +1,16 @@
+GST Step 1.5 (Reference-Anchored) - Sequence Variation Analysis
+============================================================
+
+Total_alignment_positions: 214
+Reliable_positions: 214
+Gap_rich_positions: 0
+Conserved_positions: 3
+Biallelic_positions: 16
+Triallelic_positions: 23
+Highly_variable_positions: 172
+Variable_positions: 211
+Variable_fraction_of_reliable: 0.9860
+Mean_entropy_reliable: 1.3883
+Median_entropy_reliable: 1.3128
+Mean_conservation_reliable: 0.6876
+Median_conservation_reliable: 0.7325

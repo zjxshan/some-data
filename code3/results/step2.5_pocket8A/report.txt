@@ -1,0 +1,100 @@
+STEP 2.5: Pocket 8Å Focused Analysis (Multi-grouping)
+======================================================================
+
+Pocket 8Å residues: 53
+Variable pocket sites: 53
+
+
+======================================================================
+Mode: AA_identity
+======================================================================
+Analyzed positions: 32
+Permutation FDR < 0.05: 0
+Permutation FDR < 0.10: 0
+Strong effect: 9
+Large separation: 19
+Well-supported: 4
+
+Top 10:
+ Position_8AGQ Unique_Groups  N_Valid_Groups  Max_Mean_Separation High_Energy_Group Low_Energy_Group  Standardized_Separation  Kruskal_P  Permutation_P  Permutation_FDR  Min_Group_N  Combined_Rank
+           173          ILMT               4            10.847043                 M                T                 1.998637   0.041079       0.012099         0.319968            4       1.000000
+           109           DPV               3             9.596758                 V                P                 1.696784   0.120432       0.039996         0.319968            3       2.666667
+            12            AV               2             8.023183                 A                V                 1.379322   0.033435       0.032197         0.319968            3       3.000000
+           180          AGTV               4             7.666455                 T                A                 1.403558   0.097520       0.227277         0.783080            3       4.666667
+           123           KRS               3             6.839288                 S                K                 1.170779   0.104130       0.133387         0.711396            4       5.333333
+           114           ILM               3             6.218929                 L                I                 1.105628   0.053051       0.106489         0.681532            6       5.666667
+            33            IV               2             5.978099                 I                V                 1.042885   0.033216       0.037396         0.319968            5       5.666667
+           104           ASV               3             4.743969                 S                A                 0.804094   0.240707       0.389461         0.783080            3      10.333333
+            10          KMRT               4             4.999590                 K                M                 0.839397   0.251065       0.452255         0.783080            6      11.000000
+           112            FY               2             3.305891                 Y                F                 0.554625   0.205275       0.252175         0.783080            6      11.000000
+
+======================================================================
+Mode: PhysChem_6class
+======================================================================
+Analyzed positions: 18
+Permutation FDR < 0.05: 0
+Permutation FDR < 0.10: 1
+Strong effect: 3
+Large separation: 9
+Well-supported: 2
+
+Top 10:
+ Position_8AGQ               Unique_Groups  N_Valid_Groups  Max_Mean_Separation High_Energy_Group Low_Energy_Group  Standardized_Separation  Kruskal_P  Permutation_P  Permutation_FDR  Min_Group_N  Combined_Rank
+           173            HydrophobicPolar               2             9.001979       Hydrophobic            Polar                 1.706761   0.005826       0.003600         0.064794            4       1.333333
+           109  HydrophobicNegativeSpecial               3             9.596758       Hydrophobic          Special                 1.661311   0.115792       0.040396         0.353365            3       1.666667
+           180            HydrophobicPolar               2             6.489500             Polar      Hydrophobic                 1.205816   0.040243       0.058894         0.353365            3       3.000000
+           104            HydrophobicPolar               2             3.837694             Polar      Hydrophobic                 0.648273   0.146735       0.123788         0.557044            9       4.666667
+           121 AromaticHydrophobicPositive               3             4.530249          Positive      Hydrophobic                 0.755066   0.289757       0.386861         0.888931            4       5.000000
+           123               PolarPositive               2             3.230956             Polar         Positive                 0.533976   0.179032       0.253175         0.888931            6       6.666667
+            10    HydrophobicPolarPositive               3             3.614797             Polar      Hydrophobic                 0.604884   0.323952       0.448455         0.888931            7       7.000000
+            34               NegativePolar               2             3.237099             Polar         Negative                 0.529147   0.353160       0.400460         0.888931            3       7.666667
+            37            HydrophobicPolar               2             2.431258       Hydrophobic            Polar                 0.414893   0.259640       0.355164         0.888931            7       9.333333
+           179         HydrophobicNegative               2             2.461283       Hydrophobic         Negative                 0.432309   0.503500       0.493851         0.888931            3      10.000000
+
+======================================================================
+Mode: PhysChem_3class
+======================================================================
+Analyzed positions: 17
+Permutation FDR < 0.05: 0
+Permutation FDR < 0.10: 1
+Strong effect: 2
+Large separation: 8
+Well-supported: 1
+
+Top 10:
+ Position_8AGQ                    Unique_Groups  N_Valid_Groups  Max_Mean_Separation    High_Energy_Group     Low_Energy_Group  Standardized_Separation  Kruskal_P  Permutation_P  Permutation_FDR  Min_Group_N  Combined_Rank
+           173        Hydrophobic_AromaticPolar               2             9.001979 Hydrophobic_Aromatic                Polar                 1.706761   0.005826       0.003200         0.054395            4       1.000000
+           180        Hydrophobic_AromaticPolar               2             6.339825                Polar Hydrophobic_Aromatic                 1.075487   0.064078       0.088891         0.706563            3       2.000000
+           104        Hydrophobic_AromaticPolar               2             3.837694                Polar Hydrophobic_Aromatic                 0.648273   0.146735       0.124688         0.706563            9       3.666667
+            10 ChargedHydrophobic_AromaticPolar               3             4.459331                Polar Hydrophobic_Aromatic                 0.744444   0.168500       0.288971         0.808609            7       4.000000
+           121      ChargedHydrophobic_Aromatic               2             3.652905              Charged Hydrophobic_Aromatic                 0.602616   0.212247       0.275172         0.808609            4       5.000000
+           123                     ChargedPolar               2             3.230956                Polar              Charged                 0.533976   0.179032       0.266473         0.808609            6       5.666667
+            34                     ChargedPolar               2             3.237099                Polar              Charged                 0.529147   0.353160       0.402460         0.808609            3       7.000000
+            37        Hydrophobic_AromaticPolar               2             2.431258 Hydrophobic_Aromatic                Polar                 0.414893   0.259640       0.355164         0.808609            7       8.333333
+            32      ChargedHydrophobic_Aromatic               2             2.399586 Hydrophobic_Aromatic              Charged                 0.390577   0.554602       0.475652         0.808609            4      10.000000
+             8        Hydrophobic_AromaticPolar               2             1.816492                Polar Hydrophobic_Aromatic                 0.296014   0.525399       0.447955         0.808609           11      10.333333
+
+
+Mode comparison (top 20):
+======================================================================
+ Position_8AGQ  Effect_AA_identity  P_AA_identity  Effect_PhysChem_6class  P_PhysChem_6class  Effect_PhysChem_3class  P_PhysChem_3class
+           173            1.998637       0.012099                1.706761           0.003600                1.706761           0.003200
+           109            1.696784       0.039996                1.661311           0.040396                0.211925           0.630037
+           180            1.403558       0.227277                1.205816           0.058894                1.075487           0.088891
+           121            0.697475       0.446755                0.755066           0.386861                0.602616           0.275172
+           104            0.804094       0.389461                0.648273           0.123788                0.648273           0.124688
+            10            0.839397       0.452255                0.604884           0.448455                0.744444           0.288971
+           123            1.170779       0.133387                0.533976           0.253175                0.533976           0.266473
+            34            0.529147       0.397560                0.529147           0.400460                0.529147           0.402460
+           174            0.465329       0.464954                0.502349           0.738726                0.512378           0.722228
+           179            0.397331       0.533147                0.432309           0.493851                0.236876           0.669033
+            37            0.709804       0.457954                0.414893           0.355164                0.414893           0.355164
+            32            0.515404       0.694531                0.386182           0.812619                0.390577           0.475652
+            36            0.381860       0.762524                0.284189           0.650035                0.243938           0.700130
+           116            0.519537       0.668733                0.268358           0.587741                     NaN                NaN
+             8            0.562445       0.550745                0.094061           0.816018                0.296014           0.447955
+           172            0.486975       0.613139                0.081841           0.855314                0.081841           0.862714
+            40            0.081019       0.831917                0.081019           0.826817                0.081019           0.827817
+           113            0.089122       0.984702                0.070290           0.889911                0.214826           0.645735
+             9            0.267676       0.868813                     NaN                NaN                     NaN                NaN
+            12            1.379322       0.032197                     NaN                NaN                     NaN                NaN

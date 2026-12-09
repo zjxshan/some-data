@@ -1,0 +1,25 @@
+======================================================================
+STEP 3 - Pocket-Only Model Summary
+======================================================================
+Number of sequences: 35
+Pocket positions (MSA): [36, 37, 38, 62, 143, 146, 147, 150, 151, 155, 215, 218]
+Corresponding PDB residues: ['A11', 'V12', 'C13', 'L35', 'N108', 'V111', 'F112', 'V115', 'F116', 'I120', 'A172', 'Y175']
+
+LOOCV R² = -0.2029
+LOOCV RMSE = 6.1489
+
+Top 5 most stable coefficients (Frequency × Avg_Coeff):
+  F112 (MSA 147): freq=0.95, score=66.5575
+  V12 (MSA 37): freq=0.95, score=64.7093
+  A172 (MSA 215): freq=0.78, score=64.5912
+  F116 (MSA 151): freq=0.83, score=50.8077
+  Y175 (MSA 218): freq=0.82, score=40.2128
+
+Interpretation:
+⚠️ The pocket-only model shows weak predictive power, suggesting that either the binding energy is not strongly determined by these 12 residues alone, or sequence diversity in the pocket is limited.
+
+Output files:
+  - loocv_predictions.csv
+  - loocv_performance.csv
+  - elastic_net_coefficients.csv
+  - pocket_residue_heatmap.csv

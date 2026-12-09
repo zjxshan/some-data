@@ -1,0 +1,31 @@
+======================================================================
+STEP 3.2-QC SUMMARY
+======================================================================
+
+Purpose:
+Correctly handle undefined Pearson/Spearman correlations caused by constant input.
+
+Outer-CV iterations: 100
+Total prediction records: 700
+
+Constant prediction folds:
+21 / 100
+
+Correlation availability:
+Spearman valid: 54 / 100
+Spearman undefined: 46
+Pearson valid: 54 / 100
+Pearson undefined: 46
+
+Performance summary:
+      Metric  N_valid  N_invalid      Mean    Median       SD       Min      Max
+        RMSE      100          0  5.937986  5.732647 1.347679  3.315091 9.673947
+         MAE      100          0  4.924048  4.810391 1.266155  2.631480 8.403150
+          R2      100          0 -0.491119 -0.161427 0.810873 -4.335421 0.018353
+Spearman_rho       54         46  0.050331  0.000000 0.410188 -0.632456 0.866025
+   Pearson_r       54         46 -0.046431 -0.037675 0.356957 -0.690169 0.846630
+
+Interpretation:
+Undefined Pearson/Spearman correlations were retained as NaN and were excluded only from the corresponding correlation summary.
+No outer-CV iteration was discarded because of ConstantInputWarning.
+RMSE, MAE, and R2 were retained for every valid outer-CV iteration.

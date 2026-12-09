@@ -1,0 +1,27 @@
+======================================================================
+STEP 3 - ESM2 EMBEDDING SUMMARY
+======================================================================
+Sequences: 35
+ESM2 model: facebook/esm2_t33_650M_UR50D
+Embedding dimension: 1280
+PCA components (90% variance): 13
+
+Elastic Net LOOCV R² = 0.0431
+XGBoost LOOCV R² = 0.0741
+
+⚠️ ESM2 embeddings show no predictive power (R² ≤ 0).
+   This indicates that from the sequence level alone,
+   binding energy differences are not explainable given
+   the current dataset (n=35, sequence diversity, experimental noise).
+   This is a scientifically meaningful negative result.
+
+Interpretation of negative result:
+  - The pre-trained ESM2 contains rich structural/evolutionary information.
+  - Its failure suggests that binding energy is either:
+      1. Dominated by 3D conformational heterogeneity (not captured by sequence).
+      2. Obscured by experimental measurement noise (n=35 too small).
+      3. Determined by very subtle epistatic interactions beyond current feature extraction.
+
+Next step:
+  - If R² > 0.1: proceed with structure-based (AlphaFold) analysis.
+  - If R² ≤ 0: discontinue sequence-based ML; rely on Step 2.5 + literature candidates.

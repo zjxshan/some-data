@@ -1,0 +1,24 @@
+======================================================================
+STEP 3 SUMMARY
+======================================================================
+
+Number of sequences: 35
+Number of variable positions: 241
+Number of features after encoding: 723
+
+Model Performance (LOOCV):
+     Model        R2     RMSE
+ElasticNet -0.380184 6.586404
+   XGBoost -0.165215 6.051776
+  Baseline  0.000000 5.606344
+
+Elastic Net stability threshold: 0.8
+XGBoost stability threshold: 0.8
+Number of consensus candidates: 1
+
+Top 5 consensus candidates (MSA position, Combined_Score, Literature_Status):
+  Pos 85: score=0.3432, status=Novel
+
+Literature anchors (PtGSTF8): 37, 41, 143, 147, 150, 218
+
+Output files are in: /home/sqs/beilin-2/code/results/step3

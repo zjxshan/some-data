@@ -1,0 +1,7 @@
+Protein,MSA_Position,MSA_Residue,Residue,Position,Evidence,Reference
+GST36,37,V,Val,12,Hydrophobic interaction + backbone H-bond,Eichenberger et al. Nature Catalysis 2023
+GST36,41,R,Arg,16,Water-mediated bridge to substrate,Eichenberger et al. Nature Catalysis 2023
+GST36,143,N,Asn,108,Hydrogen bond with substrate analogue (flavonoid recognition),Eichenberger et al. Nature Catalysis 2023
+GST36,147,F,Phe,112,¦Ð-¦Ð interaction with substrate analogue,Eichenberger et al. Nature Catalysis 2023
+GST36,150,V,Val,115,Hydrophobic interaction with substrate,Eichenberger et al. Nature Catalysis 2023
+GST36,218,Y,Tyr,175,Water-mediated bridge to substrate,Eichenberger et al. Nature Catalysis 2023

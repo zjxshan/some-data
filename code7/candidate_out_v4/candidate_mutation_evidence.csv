@@ -1,0 +1,6 @@
+mutation,pos,aa_high,aa_low,high_n,high_mean,high_median,high_win_rate,low_n,low_mean,low_median,low_win_rate,delta_mean,direction_consistent,note
+12:A>V,12,A,V,23,29.23,29.78,0.696,3,21.21,20.55,0.107,8.02,True,
+12:G>V,12,G,V,2,31.19,31.19,0.635,3,21.21,20.55,0.107,9.98,True,
+112:H>F,112,H,F,2,35.22,35.22,0.885,6,25.06,24.95,0.288,10.16,True,
+112:Q>F,112,Q,F,2,33.44,33.44,0.788,6,25.06,24.95,0.288,8.38,True,
+116:M>F,116,M,F,3,30.44,33.31,0.653,5,27.15,26.32,0.383,3.29,True,

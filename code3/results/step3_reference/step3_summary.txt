@@ -1,0 +1,22 @@
+======================================================================
+STEP 3 (Reference-Anchored) SUMMARY
+======================================================================
+
+Number of sequences: 35
+Number of positions: 214 (8AGQ numbering 1-214)
+Number of features: 642
+
+LOOCV Performance (NO data leakage):
+     Model        R2     RMSE
+ElasticNet -0.766286 7.450927
+   XGBoost -0.283662 6.351923
+  Baseline  0.000000 5.606344
+
+Stability threshold: 0.8
+Consensus candidates: 1
+
+Top 5 consensus candidates:
+  Pos 56: score=0.2910, Novel
+
+Literature anchors: 12, 16, 108, 112, 115, 175
+Output: /home/sqs/beilin-2/code2/results/step3_reference

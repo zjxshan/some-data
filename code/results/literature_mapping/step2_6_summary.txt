@@ -1,0 +1,35 @@
+======================================================================
+STEP 2.6 SUMMARY
+Automatic MSA QC + Literature Residue Mapping
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+Original GST sequences: 35
+Reference-augmented sequences: 36
+Reference sequence: GST-36
+Original MSA length: [286]
+Reference MSA length: [286]
+
+ALIGNMENT QC
+----------------------------------------------------------------------
+Unchanged original GST alignments: 35/35
+STATUS: PASS — original 35-GST alignment coordinates are unchanged.
+
+LITERATURE MAPPING
+----------------------------------------------------------------------
+Literature residues: 6
+Successfully mapped: 6/6
+
+STEP 2.5 OVERLAP
+----------------------------------------------------------------------
+Step 2.5 candidates: 204
+Exact literature overlaps: 5
+Candidates within ±5 MSA positions: 34
+
+INTERPRETATION
+----------------------------------------------------------------------
+GST-36/8AGQ is treated as an external structural and biological reference, not as a 36th ML sample.
+Literature residues are not used to define the primary ML feature set. They are retained as independent biological validation annotations.
+Exact MSA-coordinate overlap indicates that a sequence-derived candidate corresponds to a known literature-supported residue.
+Proximity within a few MSA positions is reported only as a local sequence-region relationship and does not imply spatial proximity in three-dimensional structure.

@@ -1,0 +1,48 @@
+Identity-based Filtering Summary
+============================================================
+
+Identity threshold: >= 55.0%
+Original sequences: 35
+Kept sequences: 28
+Removed sequences: 7
+
+Kept sequences:
+GST_ID  Identity_Percent  Coverage_Percent  Mismatches  Insertions  Deletions
+ GST01             74.65             99.53          54           0          1
+ GST02             56.54            100.00          93           0          0
+ GST04             66.36            100.00          72          18          0
+ GST06             62.44             99.53          80           1          1
+ GST07             65.26             99.53          74           0          1
+ GST08             70.56            100.00          63           0          0
+ GST09             75.23            100.00          53           0          0
+ GST10             72.90            100.00          58           0          0
+ GST11             78.40             99.53          46           0          1
+ GST12             67.14             99.53          70           3          1
+ GST13             74.30            100.00          55           1          0
+ GST14             58.41            100.00          89          13          0
+ GST15             75.23            100.00          53           1          0
+ GST16             74.65             99.53          54           0          1
+ GST17             71.03            100.00          62           0          0
+ GST18             72.90            100.00          58           0          0
+ GST19             60.77             97.66          82           6          5
+ GST20             75.59             99.53          52           0          1
+ GST21             58.22             99.53          89           0          1
+ GST22             72.90            100.00          58           0          0
+ GST23             73.71             99.53          56           0          1
+ GST24             73.24             99.53          57           0          1
+ GST25             70.09            100.00          64          16          0
+ GST26             66.36            100.00          72           0          0
+ GST27             65.42            100.00          74          16          0
+ GST28             60.09             99.53          85           0          1
+ GST29             97.20            100.00           6           0          0
+ GST30             90.65            100.00          20           0          0
+
+Removed sequences:
+GST_ID  Identity_Percent  Coverage_Percent
+ GST03             28.43             95.33
+ GST05             29.44             84.11
+ GST31             26.32             88.79
+ GST32             43.33             98.13
+ GST33             47.42             99.53
+ GST34             46.95             99.53
+ GST35             27.72             94.39

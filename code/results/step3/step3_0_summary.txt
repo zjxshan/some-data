@@ -1,0 +1,37 @@
+======================================================================
+STEP 3.0 SUMMARY
+GST Physicochemical Feature Construction + QC
+======================================================================
+
+DATASET
+----------------------------------------------------------------------
+GST sequences: 35
+Variable positions: 204
+Gap-containing positions: 30
+Gap-free positions: 174
+
+RAW FEATURE MATRIX
+----------------------------------------------------------------------
+Raw matrix: 35 x 612
+Expected raw features: 204 x 3 = 612
+Raw missing values: 222
+
+PRIMARY ML FEATURE MATRIX
+----------------------------------------------------------------------
+ML matrix: 35 x 440
+ML missing values: 0
+Gap-containing positions excluded: 30
+Features excluded because of gaps: 90
+Constant features removed after gap filtering: 82
+
+IMPORTANT
+----------------------------------------------------------------------
+Gap-containing positions were not imputed.
+Gap-containing positions are retained separately for annotation/sensitivity analysis.
+Constant physicochemical features were removed, but the corresponding residue was not automatically removed.
+Binding energy was not used for feature filtering.
+GST-36 / PtGSTF8 was not included in the ML matrix.
+
+NEXT STEP
+----------------------------------------------------------------------
+Review the final ML feature count and excluded positions before model training.
